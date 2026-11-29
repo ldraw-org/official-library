@@ -1,0 +1,115 @@
+ldraw.org Parts Update 2026-11
+----------------------------------------------------------------------------
+
+Redistributable Parts Library - Core Library
+----------------------------------------------------------------------------
+
+Notes created Sun, 29 Nov 2026 01:21:49 +0000 by the Parts Tracker
+
+Release statistics:
+   Total files: 460
+   New files: 366
+   New Parts: 250
+   New Subparts: 93
+   New Primitives: 20
+   New 48_Primitives: 1
+   New Part_Texmaps: 2
+
+Moved Parts
+   32533p212.dat              ~Moved to 32533p0212
+   32533p225.dat              ~Moved to 32533p0225
+   32533p226.dat              ~Moved to 32533p0226
+   32533p234.dat              ~Moved to 32533p0234
+   32533p253.dat              ~Moved to 32533p0253
+   32533p265.dat              ~Moved to 32533p0265
+   32533p279.dat              ~Moved to 32533p0279
+   32533p287.dat              ~Moved to 32533p0287
+   32533p416.dat              ~Moved to 32533p0416
+   32533p429.dat              ~Moved to 32533p0429
+   32533p437.dat              ~Moved to 32533p0437
+   32533p442.dat              ~Moved to 32533p0442
+   32533p447.dat              ~Moved to 32533p0447
+   32533p468.dat              ~Moved to 32533p0468
+   32533p473.dat              ~Moved to 32533p0473
+   32533p485.dat              ~Moved to 32533p0485
+   32533p521.dat              ~Moved to 32533p0521
+   32533p536.dat              ~Moved to 32533p0536
+   32533p543.dat              ~Moved to 32533p0543
+   32533p548.dat              ~Moved to 32533p0548
+   32533p555.dat              ~Moved to 32533p0555
+   32533p565.dat              ~Moved to 32533p0565
+   32533p574.dat              ~Moved to 32533p0574
+   32533p589.dat              ~Moved to 32533p0589
+   32533p631.dat              ~Moved to 32533p0631
+   3010p918.dat               ~Moved to 3010p0918
+   3010p924.dat               ~Moved to 3010p0924
+   3010p928.dat               ~Moved to 3010p0928
+   s13a.dat                   ~Moved to 4114700a
+
+Renamed Parts
+   s\5404s01.dat              ~Slope Brick 18  2 x  1 x  0.667 without Top Surfaces
+   changed to    ~Slope 18  2 x  1 x  0.667 without Top Patternable Surfaces
+   6255869h.dat               Sticker  1.8 x  1.8 with Black/White Checkered Flag
+   changed to    =Sticker  1.8 x  1.8 with Black/White Checkered Flag
+   6255869jc01.dat            Sticker  0.9 x  2.0 with Bumper Reflector Left (Formed)
+   changed to    Sticker  0.8 x  1.9 with Bumper Reflector Left (Formed)
+   6255869v.dat               Sticker  0.9 x  1.9 with Front Spoiler Middle
+   changed to    Sticker  0.8 x  1.9 with Front Spoiler Middle
+   6255869mc01.dat            Sticker  1.9 x  1.9 with Dodge Demon Logo Right (Formed)
+   changed to    Sticker  1.9 x  1.8 with Dodge Demon Logo Right (Formed)
+   6255869qc01.dat            Sticker  1.9 x  3.9 with Dodge "SRT" Logo Left (Formed)
+   changed to    Sticker  1.9 x  3.8 with Dodge "SRT" Logo Left (Formed)
+   6255869sc01.dat            Sticker  1.9 x  3.9 with Dodge Hood (Formed)
+   changed to    Sticker  1.9 x  3.8 with Dodge Hood (Formed)
+   6255869uc01.dat            Sticker  0.9 x  1.7 with Front Spoiler Right (Formed)
+   changed to    Sticker  0.8 x  1.6 with Front Spoiler Right (Formed)
+   30213d01.dat               Rock  2 x  2 Crystal 3 Point with Magnetic Silver Copper Machine Sticker
+   changed to    Rock  2 x  2 Crystal 3 Point with Metallic Silver and Copper Insectoids Circuitry
+
+Other Fixed Parts
+   41747ps1.dat               Wedge  2 x  6 Double Right with AT-TE Pattern
+   41748ps1.dat               Wedge  2 x  6 Double Left with AT-TE Pattern
+   41749.dat                  Slope Brick Round  3 x  8 x  2 Right
+   41750.dat                  Slope Brick Round  3 x  8 x  2 Left
+   2359p02.dat                Baseplate 32 x 32 Road 7-Stud Curve with Lagoon Pattern
+   6851.dat                   Duplo Baseplate 12 x 16
+   4268.dat                   Duplo Baseplate 24 x 24
+   s\2756s01.dat              ~Duplo Tile  2 x  2 x  1 without Top Surface
+   s\84859p01s03.dat          ~Minifig Head Muppet Gonzo Eye Half
+   s\98138p3cs01.dat          ~Tile  1 x  1 Round Dark Turquoise Beetle Half Pattern
+   44126.dat                  Slope Brick Curved  6 x  2
+   41748.dat                  Wedge  2 x  6 Double Left
+   41747.dat                  Wedge  2 x  6 Double Right
+   47753.dat                  Wedge  4 x  4 Triple Curved without Studs
+   93249pq0.dat               Minifig Headdress Horus with Eye Pattern
+   93249.dat                  Minifig Headdress Horus
+   3009.dat                   Brick  1 x  6
+   3010.dat                   Brick  1 x  4
+   3008.dat                   Brick  1 x  8
+   3007.dat                   Brick  2 x  8
+   3005.dat                   Brick  1 x  1
+   3006.dat                   Brick  2 x 10
+   3004.dat                   Brick  1 x  2
+   3003.dat                   Brick  2 x  2
+   3002.dat                   Brick  2 x  3
+   3001.dat                   Brick  2 x  4
+   3024.dat                   Plate  1 x  1
+   3026.dat                   Plate  6 x 24
+   3023b.dat                  Plate  1 x  2
+   3022.dat                   Plate  2 x  2
+   3021.dat                   Plate  2 x  3
+   3020.dat                   Plate  2 x  4
+   3011.dat                   Duplo Brick  2 x  4
+   3001pt1.dat                Brick  2 x  4 with "SHELL" Pattern
+   3032.dat                   Plate  4 x  6
+   3031.dat                   Plate  4 x  4
+   3030.dat                   Plate  4 x 10
+   3029.dat                   Plate  4 x 12
+   3028.dat                   Plate  6 x 12
+   3027.dat                   Plate  6 x 16
+   41747pq0.dat               Wedge  2 x  6 Double Right with Bricks and Hieroglyphs Pattern
+   41748pq0.dat               Wedge  2 x  6 Double Left with Bricks and Hieroglyphs Pattern
+   41766.dat                  Slope Brick Curved  8 x  2 x  2
+
+Minor Edits
+   833 Parts with minor administrative edits and/or license changes
